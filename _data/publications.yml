@@ -1,0 +1,68 @@
+# Settings for the Publications page. The papers themselves come from INSPIRE
+# (_data/inspire.json, written by scripts/fetch_inspire.py).
+#
+# Records are keyed by INSPIRE record number (the number in the inspirehep.net/literature/ URL),
+# which does not change when a paper is published.
+
+# Papers highlighted at the top of the page, in this order. Title, authors and
+# journal come from INSPIRE; the summary, figure and caption are written here.
+# Figures are in images/papers/ and come from the papers (all CC BY 4.0).
+highlights:
+  - id: 3237567
+    summary: >-
+      Analysing one gravitational-wave signal usually takes hours to days on CPUs,
+      which will not scale to next-generation detectors. We tested four GPU samplers
+      on all 150 binary black holes in GWTC-4.0: the best agrees with the standard
+      CPU pipeline on every event, and a single GPU can analyse the whole catalogue
+      in under a week.
+    figure: gwtc4-gpu-sampling-time.png
+    caption: >-
+      Time to analyse each of the 150 events with the standard CPU pipeline (top)
+      and four GPU samplers.
+  - id: 3182294
+    summary: >-
+      Seven tests of general relativity with the signals in GWTC-5.0. One of them,
+      the polarisation test, asks whether gravitational waves carry polarisations
+      that general relativity does not allow. The data strongly disfavour purely
+      scalar or vector polarisations and show no strong evidence for additional ones.
+    figure: gwtc5-polarisation.png
+    caption: >-
+      Evidence for alternative polarisations relative to the tensor polarisations
+      of general relativity (negative values disfavour the alternative).
+  - id: 2844261
+    summary: >-
+      Measuring the expansion rate of the Universe needs both the distance and the
+      redshift of a source. Gravitational waves give the distance, and redshift
+      stretches the masses we observe, so the observed black hole mass distribution
+      carries cosmological information. We reconstruct that distribution with a
+      flexible, non-parametric model and apply it to 70 binary black holes from GWTC-3.
+    figure: cosmology-mass-distribution.png
+    caption: >-
+      The same black hole population (top) looks different in the detector frame
+      (bottom) for different values of the Hubble constant.
+  - id: 2658434
+    summary: >-
+      In some alternatives to general relativity, left- and right-handed
+      gravitational waves are amplified or damped differently as they travel, a sign
+      that gravity violates parity. Using 71 binary black holes from GWTC-3, we set
+      the most precise constraint on this effect at the time and found no evidence
+      for it.
+    figure: birefringence.png
+    caption: >-
+      How birefringence changes a signal: one handedness is amplified and the other
+      damped (top), which changes the waveform the detectors see (bottom).
+
+# Collaboration papers to show. Other collaboration papers are only in the INSPIRE list.
+selected_collaboration:
+  - 3182294 # GWTC-5.0: Tests of General Relativity
+  - 3131608 # GWTC-4.0: Tests of General Relativity. I.
+
+# One plain line on what I did, shown under the paper.
+notes:
+  3212192: "Contribution: developed and tested the sampler used in this work"
+  3169589: "Contribution: ran the Bayesian parameter estimation for the simulated Einstein Telescope signals"
+  3216722: "Contribution: lead developer of Jim and ripple, on which this work is built"
+  3184890: "Contribution: lead developer of Jim and ripple, on which this work is built"
+  3147111: "Contribution: proposed the project and supervised the students in its early stage"
+  3182294: "Contribution: lead analyst for the polarisation test"
+  3131608: "Contribution: analyst for the polarisation test"

@@ -1,0 +1,34 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% comment %}
+  Papers come from INSPIRE (_data/inspire.json, written by scripts/fetch_inspire.py).
+  The selected collaboration papers and the contribution notes are set in _data/publications.yml.
+{% endcomment %}
+
+{% assign inspire = site.data.inspire %}
+{% assign settings = site.data.publications %}
+
+<h2>Highlights</h2>
+{% assign all_papers = inspire.lead | concat: inspire.coauthor | concat: inspire.collaboration %}
+{% for h in settings.highlights %}{% assign p = all_papers | where: "id", h.id | first %}{% if p %}{% include highlight.html paper=p highlight=h %}{% endif %}{% endfor %}
+
+<h2>Lead-author papers</h2>
+<ol class="pub-list">
+{% for paper in inspire.lead %}{% include publication.html paper=paper %}{% endfor %}
+</ol>
+
+<h2>Co-authored papers</h2>
+<ol class="pub-list">
+{% for paper in inspire.coauthor %}{% include publication.html paper=paper %}{% endfor %}
+</ol>
+
+<h2>Selected collaboration papers</h2>
+<p class="pub-intro">Member of the LIGO Scientific Collaboration (2023–⁠2025) and the Virgo Collaboration (since 2025). <a href="{{ inspire.collaboration_url }}">All collaboration papers on INSPIRE</a>.</p>
+<ol class="pub-list">
+{% for paper in inspire.collaboration %}{% if settings.selected_collaboration contains paper.id %}{% include publication.html paper=paper %}{% endif %}{% endfor %}
+</ol>

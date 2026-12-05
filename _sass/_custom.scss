@@ -1,0 +1,223 @@
+/* Site-specific styles: the publication list built from INSPIRE. */
+
+.pub-intro {
+  font-size: 0.9em;
+}
+
+.pub-list {
+  margin-left: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.pub {
+  margin-bottom: 1.1em;
+  line-height: 1.45;
+}
+
+.pub-list .pub-title,
+.highlight .pub-title {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pub-authors,
+.pub-meta,
+.pub-note {
+  font-size: 0.85em;
+}
+
+.pub-meta,
+.pub-note {
+  opacity: 0.75;
+}
+
+.pub-note {
+  font-style: italic;
+}
+
+/* Compact one-line footer. It is pinned to the bottom of the window on wide
+   screens, so the fixed sidebar stops above it instead of running underneath. */
+
+$footer-height: 2.25rem;
+
+.page__footer {
+  margin-top: 0;
+
+  footer {
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+
+.page__footer-copyright {
+  padding: 0.6em 0;
+  line-height: 1.4;
+
+  /* Fixed one-line height only where the footer is pinned; phones let it wrap. */
+  @include breakpoint($large) {
+    padding: 0;
+    line-height: $footer-height;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media screen and (min-width: $sidebar-screen-min-width) {
+  .sidebar {
+    bottom: calc(#{$footer-height} + 1px);
+  }
+}
+
+/* On wide screens, let long sidebar entries (e.g. the affiliation) wrap instead of
+   being cut off. On phones the links are in the "Follow" dropdown, which keeps
+   each entry on one line. */
+@include breakpoint($large) {
+  .author__urls li {
+    white-space: normal;
+  }
+}
+
+/* Layout on wide screens: a fixed-width sidebar, a clear gap, and a main column
+   of comfortable reading width, centred together. The header lines up with it. */
+
+$sidebar-width: 230px;
+$column-gap: 4.5rem;
+$content-width: 46rem;
+$layout-width: calc(#{$sidebar-width} + #{$column-gap} + #{$content-width} + 2em);
+
+@include breakpoint($large) {
+  #main,
+  .masthead__inner-wrap,
+  .page__footer footer {
+    max-width: $layout-width;
+  }
+
+  .sidebar {
+    width: $sidebar-width;
+    max-width: $sidebar-width;
+  }
+
+  .page,
+  .archive {
+    float: none;
+    width: auto;
+    max-width: $content-width;
+    margin-left: calc(#{$sidebar-width} + #{$column-gap});
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* More room between sidebar items. */
+  .author__avatar img {
+    max-width: 180px;
+  }
+
+  .author__content {
+    margin-bottom: 1.25em;
+  }
+
+  .author__urls li {
+    margin-bottom: 0.45em;
+  }
+
+  .author__urls a {
+    margin-bottom: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+
+/* Phones and tablets: the "Follow" dropdown opens below its button, right edges
+   aligned so it stays on screen, with the pointer arrow under the button. */
+@media screen and (max-width: #{$large - 1px}) {
+  .author__urls {
+    &:before,
+    &:after {
+      left: auto;
+    }
+
+    &:before {
+      right: 20px;
+    }
+
+    &:after {
+      right: 20px;
+      border-color: var(--global-bg-color) transparent;
+    }
+  }
+}
+
+/* Highlighted papers: summary beside a figure from the paper; stacked on phones. */
+.highlight {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+  margin-bottom: 2.25em;
+
+  @include breakpoint($medium) {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    gap: 1.75em;
+  }
+}
+
+.highlight__summary {
+  margin-top: 0.6em;
+  font-size: 0.9em;
+  line-height: 1.55;
+}
+
+/* Keep the contribution line close to the summary, and drop the trailing gap
+   so the stacked figure on phones is not pushed far down. */
+.highlight__summary:has(+ .pub-note) {
+  margin-bottom: 0.4em;
+}
+
+.highlight__text > :last-child {
+  margin-bottom: 0;
+}
+
+.highlight .highlight__figure {
+  margin: 0;
+  display: block;
+
+  a {
+    display: block;
+  }
+
+  img {
+    display: block;
+    margin: 0;
+    width: 100%;
+    max-width: 22rem;
+    border: 1px solid var(--global-border-color);
+    border-radius: 4px;
+    background: #fff;
+  }
+
+  figcaption {
+    margin: 0.5em 0 0;
+    padding: 0;
+    font-family: inherit;
+    text-align: left;
+    font-size: 0.75em;
+    line-height: 1.4;
+    opacity: 0.75;
+  }
+}
+
+/* Documentation and code links under each package on the Software page. */
+.software-links {
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
+/* The template's Follow button (phones and tablets) uses the light text colour
+   and looks disabled; use the normal text colour. */
+.author__urls-wrapper .btn--inverse {
+  color: var(--global-text-color) !important;
+  border-color: var(--global-text-color-light) !important;
+}

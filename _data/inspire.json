@@ -1,0 +1,676 @@
+{
+  "all_url": "https://inspirehep.net/literature?q=a%20Thomas.C.K.Ng.1&sort=mostrecent",
+  "coauthor": [
+    {
+      "arxiv": "2610.07975",
+      "authors": [
+        {
+          "me": false,
+          "name": "T. Wouters"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        },
+        {
+          "me": false,
+          "name": "H. Koehn"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-10-06",
+      "doi": null,
+      "et_al": true,
+      "id": 3212192,
+      "journal": null,
+      "position": 2,
+      "title": "Scalable and sequential inference of the neutron star equation of state with the Einstein Telescope",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2606.19201",
+      "authors": [
+        {
+          "me": false,
+          "name": "L. Negri"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        },
+        {
+          "me": false,
+          "name": "T. Wouters"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-06-17",
+      "doi": "10.1103/1zg7-sd8v",
+      "et_al": true,
+      "id": 3169589,
+      "journal": "Phys. Rev. D 114, 082003",
+      "position": 2,
+      "title": "Impact of the Einstein Telescope’s duty cycle on the estimation of binary black hole parameters",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2610.26619",
+      "authors": [
+        {
+          "me": false,
+          "name": "Z. Lin"
+        },
+        {
+          "me": false,
+          "name": "J. Heynen"
+        },
+        {
+          "me": false,
+          "name": "M. Wright"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-10-19",
+      "doi": null,
+      "et_al": true,
+      "id": 3216722,
+      "journal": null,
+      "position": 4,
+      "title": "GPU-accelerated Bayesian inference for diffracted gravitational wave signals",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2607.28265",
+      "authors": [
+        {
+          "me": false,
+          "name": "D. Yallup"
+        },
+        {
+          "me": false,
+          "name": "M. Prathaban"
+        },
+        {
+          "me": false,
+          "name": "J. Alvey"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-07-30",
+      "doi": null,
+      "et_al": true,
+      "id": 3184890,
+      "journal": null,
+      "position": 4,
+      "title": "Ab Initio Real-Time Gravitational-Wave Parameter Estimation",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2604.17746",
+      "authors": [
+        {
+          "me": false,
+          "name": "B. H. Y. Cheng"
+        },
+        {
+          "me": false,
+          "name": "D. C. Cruz"
+        },
+        {
+          "me": false,
+          "name": "O. A. Hannuksela"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-04-20",
+      "doi": null,
+      "et_al": true,
+      "id": 3147111,
+      "journal": null,
+      "position": 17,
+      "title": "Testing cosmological isotropy with gravitational waves and gamma-ray bursts",
+      "year": "2026"
+    }
+  ],
+  "collaboration": [
+    {
+      "arxiv": "2610.20276",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-10-14",
+      "doi": null,
+      "et_al": true,
+      "id": 3215238,
+      "journal": null,
+      "position": 1161,
+      "title": "Search for Compact Binary Coalescences with Sub-solar Mass Components in Data from the Second Part of LIGO-Virgo-KAGRA's Fourth Observing Run",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2608.23477",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-08-24",
+      "doi": null,
+      "et_al": true,
+      "id": 3195428,
+      "journal": null,
+      "position": 1154,
+      "title": "Updated Upper Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April 2025",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2608.11620",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-08-12",
+      "doi": "10.1103/dgjv-chmt",
+      "et_al": true,
+      "id": 3190356,
+      "journal": "Phys. Rev. D 114, 103025",
+      "position": 1161,
+      "title": "Constraints on ultralight bosons from merging binary and remnant black holes observed during the second and third parts of the fourth LIGO-Virgo-KAGRA observing run",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2607.26872",
+      "authors": [
+        {
+          "me": false,
+          "name": "F. Acernese"
+        },
+        {
+          "me": false,
+          "name": "A. Agapito"
+        },
+        {
+          "me": false,
+          "name": "D. Agarwal"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "Virgo Collaboration",
+      "date": "2026-07-29",
+      "doi": null,
+      "et_al": true,
+      "id": 3184454,
+      "journal": null,
+      "position": 355,
+      "title": "Advanced Virgo during the LIGO-Virgo-KAGRA fourth observing run",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2607.19273",
+      "authors": [
+        {
+          "me": false,
+          "name": "F. Acernese"
+        },
+        {
+          "me": false,
+          "name": "A. Agapito"
+        },
+        {
+          "me": false,
+          "name": "D. Agarwal"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "Virgo Collaboration",
+      "date": "2026-07-21",
+      "doi": null,
+      "et_al": true,
+      "id": 3182280,
+      "journal": null,
+      "position": 355,
+      "title": "Calibration of the AdvancedVirgo+ Gravitational Wave Detector and Reconstruction of the Detector Strain h(t) during the Observing Run O4",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2607.19293",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-07-21",
+      "doi": null,
+      "et_al": true,
+      "id": 3182294,
+      "journal": null,
+      "position": 1168,
+      "title": "GWTC-5.0: Tests of General Relativity",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2605.27090",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-05-26",
+      "doi": null,
+      "et_al": true,
+      "id": 3160304,
+      "journal": null,
+      "position": 1158,
+      "title": "Open Data from LIGO, Virgo, and KAGRA through the Second Part of the Fourth Observing Run",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2605.27225",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-05-26",
+      "doi": null,
+      "et_al": true,
+      "id": 3160310,
+      "journal": null,
+      "position": 1168,
+      "title": "GWTC-5.0: Observations from the Second Part of the Fourth LIGO-Virgo-KAGRA Observing Run and Updates to the Gravitational-Wave Transient Catalog",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2605.27226",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-05-26",
+      "doi": null,
+      "et_al": true,
+      "id": 3160312,
+      "journal": null,
+      "position": 1161,
+      "title": "GWTC-5.0: Population Properties of Merging Compact Binaries",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2605.27227",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-05-26",
+      "doi": null,
+      "et_al": true,
+      "id": 3160313,
+      "journal": null,
+      "position": 1159,
+      "title": "GWTC-5.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-wave Propagation",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2605.27224",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-05-26",
+      "doi": null,
+      "et_al": true,
+      "id": 3160314,
+      "journal": null,
+      "position": 1161,
+      "title": "GWTC-5.0: Methods for Identifying and Characterizing Gravitational-wave Transients",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2605.27223",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-05-26",
+      "doi": null,
+      "et_al": true,
+      "id": 3160317,
+      "journal": null,
+      "position": 1161,
+      "title": "GWTC-5.0: An Introduction to Version 5.0 of the Gravitational-Wave Transient Catalog",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2603.19019",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "F. Acernese"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-03-19",
+      "doi": null,
+      "et_al": true,
+      "id": 3131608,
+      "journal": null,
+      "position": 1122,
+      "title": "GWTC-4.0: Tests of General Relativity. I. Overview and General Tests",
+      "year": "2026"
+    }
+  ],
+  "collaboration_url": "https://inspirehep.net/literature?q=a%20Thomas.C.K.Ng.1%20and%20ac%20%3E%2050&sort=mostrecent",
+  "lead": [
+    {
+      "arxiv": "2612.06190",
+      "authors": [
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        },
+        {
+          "me": false,
+          "name": "R. Chan"
+        },
+        {
+          "me": false,
+          "name": "T. Wouters"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-12-03",
+      "doi": null,
+      "et_al": true,
+      "id": 3237567,
+      "journal": null,
+      "position": 1,
+      "title": "Accelerating Bayesian inference of GWTC-4.0 with GPU-native samplers",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2410.23541",
+      "authors": [
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        },
+        {
+          "me": false,
+          "name": "S. Rinaldi"
+        },
+        {
+          "me": false,
+          "name": "O. A. Hannuksela"
+        }
+      ],
+      "collaboration": null,
+      "date": "2024-10-30",
+      "doi": null,
+      "et_al": false,
+      "id": 2844261,
+      "journal": null,
+      "position": 1,
+      "title": "Inferring cosmology from gravitational waves using non-parametric detector-frame mass distribution",
+      "year": "2024"
+    },
+    {
+      "arxiv": "2305.05844",
+      "authors": [
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        },
+        {
+          "me": false,
+          "name": "M. Isi"
+        },
+        {
+          "me": false,
+          "name": "K. W. K. Wong"
+        }
+      ],
+      "collaboration": null,
+      "date": "2023-05-09",
+      "doi": "10.1103/PhysRevD.108.084068",
+      "et_al": true,
+      "id": 2658434,
+      "journal": "Phys. Rev. D 108, 084068",
+      "position": 1,
+      "title": "Constraining gravitational wave amplitude birefringence with GWTC-3",
+      "year": "2023"
+    }
+  ]
+}

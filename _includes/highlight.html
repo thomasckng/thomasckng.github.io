@@ -1,0 +1,15 @@
+{% include base_path %}{% assign p = include.paper %}{% assign h = include.highlight %}{% assign note = site.data.publications.notes[p.id] %}
+<article class="highlight">
+  <div class="highlight__text">
+    <a class="pub-title" href="https://inspirehep.net/literature/{{ p.id }}">{{ p.title }}</a>
+    {% include pub-byline.html paper=p %}
+    <p class="highlight__summary">{{ h.summary }}</p>
+    {%- if note %}
+    <div class="pub-note">{{ note }}</div>
+    {%- endif %}
+  </div>
+  <figure class="highlight__figure">
+    <a href="{{ base_path }}/images/papers/{{ h.figure }}"><img src="{{ base_path }}/images/papers/{{ h.figure }}" alt="{{ h.caption }}" loading="lazy"></a>
+    <figcaption>{{ h.caption }}</figcaption>
+  </figure>
+</article>

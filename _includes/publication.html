@@ -1,0 +1,8 @@
+{% assign p = include.paper %}{% assign note = site.data.publications.notes[p.id] %}
+<li class="pub">
+  <a class="pub-title" href="https://inspirehep.net/literature/{{ p.id }}">{{ p.title }}</a>
+  {% include pub-byline.html paper=p %}
+  {%- if note %}
+  <div class="pub-note">{{ note }}</div>
+  {%- endif %}
+</li>

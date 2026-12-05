@@ -1,0 +1,7 @@
+# Links in the header, in this order.
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Software"
+    url: /software/
