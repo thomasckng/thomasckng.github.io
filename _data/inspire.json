@@ -150,40 +150,6 @@
   ],
   "collaboration": [
     {
-      "arxiv": "2610.20276",
-      "authors": [
-        {
-          "me": false,
-          "name": "A. G. Abac"
-        },
-        {
-          "me": false,
-          "name": "A. Abe"
-        },
-        {
-          "me": false,
-          "name": "I. Abouelfettouh"
-        },
-        {
-          "me": false,
-          "name": "…"
-        },
-        {
-          "me": true,
-          "name": "T. C. K. Ng"
-        }
-      ],
-      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
-      "date": "2026-10-14",
-      "doi": null,
-      "et_al": true,
-      "id": 3215238,
-      "journal": null,
-      "position": 1161,
-      "title": "Search for Compact Binary Coalescences with Sub-solar Mass Components in Data from the Second Part of LIGO-Virgo-KAGRA's Fourth Observing Run",
-      "year": "2026"
-    },
-    {
       "arxiv": "2608.23477",
       "authors": [
         {
