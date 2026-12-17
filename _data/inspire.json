@@ -54,6 +54,32 @@
       "year": "2026"
     },
     {
+      "arxiv": "2612.26995",
+      "authors": [
+        {
+          "me": false,
+          "name": "R. Chan"
+        },
+        {
+          "me": false,
+          "name": "H. Narola"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-12-16",
+      "doi": null,
+      "et_al": true,
+      "id": 3243802,
+      "journal": null,
+      "position": 3,
+      "title": "New hardware-accelerated and accurate waveform approximants for fast gravitational wave parameter estimation",
+      "year": "2026"
+    },
+    {
       "arxiv": "2610.26619",
       "authors": [
         {
@@ -247,7 +273,7 @@
       "et_al": true,
       "id": 3184454,
       "journal": null,
-      "position": 355,
+      "position": 362,
       "title": "Advanced Virgo during the LIGO-Virgo-KAGRA fourth observing run",
       "year": "2026"
     },
