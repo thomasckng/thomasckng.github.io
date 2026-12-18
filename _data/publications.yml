@@ -65,6 +65,7 @@ selected_collaboration:
 notes:
   3212192: "Contribution: developed and tested the sampler used in this work"
   3169589: "Contribution: ran the Bayesian parameter estimation for the simulated Einstein Telescope signals"
+  3243802: "Contribution: developed the ripple package in which these waveforms are implemented"
   3216722: "Contribution: developed Jim and ripple, on which this analysis is built"
   3184890: "Contribution: developed Jim and ripple, on which this analysis is built"
   3147111: "Contribution: proposed the project and supervised students in its early stages"
