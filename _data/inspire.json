@@ -54,6 +54,40 @@
       "year": "2026"
     },
     {
+      "arxiv": "2612.28780",
+      "authors": [
+        {
+          "me": false,
+          "name": "J. Alvey"
+        },
+        {
+          "me": false,
+          "name": "L. Berry"
+        },
+        {
+          "me": false,
+          "name": "C. Cecchini"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": null,
+      "date": "2026-12-17",
+      "doi": null,
+      "et_al": true,
+      "id": 3244975,
+      "journal": null,
+      "position": 9,
+      "title": "What's the speed limit for classical gravitational wave inference?",
+      "year": "2026"
+    },
+    {
       "arxiv": "2612.26995",
       "authors": [
         {
@@ -175,6 +209,74 @@
     }
   ],
   "collaboration": [
+    {
+      "arxiv": "2612.29074",
+      "authors": [
+        {
+          "me": false,
+          "name": "N. Abac"
+        },
+        {
+          "me": false,
+          "name": "N. Abe"
+        },
+        {
+          "me": false,
+          "name": "N. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "N. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-12-15",
+      "doi": null,
+      "et_al": true,
+      "id": 3245546,
+      "journal": null,
+      "position": 1146,
+      "title": "GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients",
+      "year": "2026"
+    },
+    {
+      "arxiv": "2612.29073",
+      "authors": [
+        {
+          "me": false,
+          "name": "N. Abac"
+        },
+        {
+          "me": false,
+          "name": "N. Abe"
+        },
+        {
+          "me": false,
+          "name": "N. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "N. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-12-14",
+      "doi": null,
+      "et_al": true,
+      "id": 3245021,
+      "journal": null,
+      "position": 1145,
+      "title": "GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
+      "year": "2026"
+    },
     {
       "arxiv": "2608.23477",
       "authors": [
