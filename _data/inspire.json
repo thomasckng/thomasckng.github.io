@@ -210,6 +210,40 @@
   ],
   "collaboration": [
     {
+      "arxiv": "2612.32267",
+      "authors": [
+        {
+          "me": false,
+          "name": "A. G. Abac"
+        },
+        {
+          "me": false,
+          "name": "A. Abe"
+        },
+        {
+          "me": false,
+          "name": "I. Abouelfettouh"
+        },
+        {
+          "me": false,
+          "name": "…"
+        },
+        {
+          "me": true,
+          "name": "T. C. K. Ng"
+        }
+      ],
+      "collaboration": "LIGO Scientific, Virgo and KAGRA Collaborations",
+      "date": "2026-12-19",
+      "doi": null,
+      "et_al": true,
+      "id": 3246318,
+      "journal": null,
+      "position": 1155,
+      "title": "Directional Search for Persistent Gravitational Waves: Updated Results from the Fourth Observing Run of the LIGO-Virgo-KAGRA Collaboration Using Data from April 2024 to April 2025",
+      "year": "2026"
+    },
+    {
       "arxiv": "2612.29074",
       "authors": [
         {
